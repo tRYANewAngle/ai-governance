@@ -16,7 +16,7 @@ Review the supplied workflow without connecting to live systems, changing settin
 ## Choose a response
 
 - **Proceed** with authorised steps when the required evidence is current, complete and consistent. Use deterministic checks for known rules. Consider related actions together when their combined impact matters.
-- **Hold** the affected action when authority or evidence is missing, stale or contradictory. Name the missing proof, who can resolve it and what allows work to resume. Check plausible errors against an independent source.
+- **Hold** the affected action when authority or evidence is missing, stale or contradictory. Name the missing proof, owner, due date or escalation trigger and what allows work to resume. Mark unresolved ownership or timing as unknown. Check plausible errors against an independent source.
 - **Request a decision** where a person has relevant context or must authorise a trade-off. Show the evidence for and against, uncertainty, alternatives and consequences. State what the reviewer can change or decline. Group similar exceptions only when delay is safe.
 - **Recheck** authority, scope, data and restrictions immediately before acting. If a material fact changed, reassess the decision. Verify the outcome before retrying an uncertain action and identify a recovery owner.
 
@@ -25,4 +25,5 @@ Review the supplied workflow without connecting to live systems, changing settin
 1. Lead with the most consequential gap and the first change to make.
 2. Give a table of decision point, response, control, owner, evidence and status. Distinguish proposed, configured, observed and unknown.
 3. Propose tests with expected outcomes and proof to collect. Include normal operation, missing or plausible but wrong inputs, insufficient authority and changed conditions. Add boundary or cumulative cases where relevant. Leave actual results unverified unless supplied.
-4. State what to record for exceptions, including evidence checked, judgement, rationale, timing and outcome. Sample routine cases for missed risks. Repeated success alone never authorises a weaker control.
+4. Trace work after a handoff. Distinguish fewer review requests from time saved. Count follow-up and rework across teams, track waiting time separately and leave unmeasured costs unknown.
+5. State what to record for exceptions, including evidence checked, judgement, rationale, timing and outcome. Sample routine cases for missed risks. Repeated success alone never authorises a weaker control.
